@@ -1,0 +1,36 @@
+{
+  "name": "zh-novel-writing-mcp",
+  "version": "0.3.0",
+  "files": [
+    "server.js",
+    "voice-stats.js",
+    "voice-tools.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yan-W-u/zh-novel-writing-mcp.git"
+  },
+  "homepage": "https://github.com/Yan-W-u/zh-novel-writing-mcp#readme",
+  "keywords": [
+    "mcp",
+    "chinese",
+    "writing",
+    "fiction",
+    "text-analysis"
+  ],
+  "description": "本地中文写作检查与文风对照，支持标点、句段、台词、口癖候选和跨章比较。",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "bin": {
+    "zh-novel-writing-mcp": "server.js",
+    "ai-feel-checker": "server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "private": true
+}
